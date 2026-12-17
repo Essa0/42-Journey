@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   WrongAnimal.hpp                                    :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: issa <issa@student.42.fr>                  +#+  +:+       +#+        */
+/*   By: iabiesat <iabiesat@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 18:00:14 by issa              #+#    #+#             */
-/*   Updated: 2026/12/17 18:24:53 by issa             ###   ########.fr       */
+/*   Updated: 2026/12/17 19:27:42 by iabiesat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,11 +14,13 @@
 #define WRONGANIMAL_HPP
 
 #include <string>
+#include <iostream>
 
 class WrongAnimal
 {
-private:
-
+protected:
+	std::string type;
+	
 public:
 	WrongAnimal(void);
 	WrongAnimal(const WrongAnimal &other);

@@ -1,4 +1,4 @@
-#include "Brain.hpp"
+#include "../include/Brain.hpp"
 
 Brain::Brain()
 {
@@ -21,6 +21,25 @@ Brain &Brain::operator=(const Brain &obj)
 		}
 	}
 	return *this;
+}
+
+void Brain::setIdea(int idx, std::string idea)
+{
+	if (idx >= 0 && idx < 100)
+		this->idea[idx] = idea;
+	else
+		std::cout << "Index out of bounds" << std::endl;
+}
+
+std::string Brain::getIdea(int idx) const
+{
+	if (idx >= 0 && idx < 100)
+		return this->idea[idx];
+	else
+	{
+		std::cout << "Index out of bounds" << std::endl;
+		return "";
+	}
 }
 
 Brain::~Brain()

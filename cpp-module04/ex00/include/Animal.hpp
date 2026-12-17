@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   Animal.hpp                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: issa <issa@student.42.fr>                  +#+  +:+       +#+        */
+/*   By: iabiesat <iabiesat@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/08/23 23:47:18 by issa              #+#    #+#             */
-/*   Updated: 2026/12/17 18:10:11 by issa             ###   ########.fr       */
+/*   Updated: 2026/12/17 19:46:40 by iabiesat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 #define ANIMAL_HPP
 
 #include <iostream>
-#include "string.h"
+#include <string>
 
 class Animal
 {

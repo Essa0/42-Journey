@@ -1,4 +1,4 @@
-#include "Animal.hpp"
+#include "include/Animal.hpp"
 #include "include/Cat.hpp"
 #include "include/Dog.hpp"
 
@@ -36,6 +36,16 @@ int main()
 			std::cout << "======Dog=====" << std::endl;
 		std::cout << i << "-" << arr[i]->getType() << std::endl;
 	}
+	
+	std::cout << "====check deep copy====" << std::endl;
+	Cat z;
+	z.setIdea(0, "I want to eat");
+	Cat q;
+	q = z;
+	q.setIdea(0, "I want to sleep");
+
+	std::cout << "z: " << z.getIdea(0) << std::endl;
+	std::cout << "q: " << q.getIdea(0) << std::endl;
 
 	std::cout << "====check copy constructor====" << std::endl;
 	Cat x;
@@ -45,6 +55,5 @@ int main()
 	{
 		delete (arr[i]);
 	}
-	std::cout << "====check destroyed for x and b====" << std::endl;
 	return 0;
 }

@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   Cat.cpp                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: issa <issa@student.42.fr>                  +#+  +:+       +#+        */
+/*   By: iabiesat <iabiesat@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/08/25 21:53:36 by issa              #+#    #+#             */
-/*   Updated: 2026/12/17 18:14:19 by issa             ###   ########.fr       */
+/*   Updated: 2026/12/17 20:54:20 by iabiesat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -37,6 +37,16 @@ Cat &Cat::operator=(const Cat &obj)
 void Cat::makeSound() const
 {
 	std::cout << "Cat Sound >_<" << std::endl;
+}
+
+void Cat::setIdea(int idx, std::string idea)
+{
+	this->brain->setIdea(idx, idea);
+}
+
+std::string Cat::getIdea(int idx) const
+{
+	return this->brain->getIdea(idx);
 }
 
 const std::string &Cat::getType() const

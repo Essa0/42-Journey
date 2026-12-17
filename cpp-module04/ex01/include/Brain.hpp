@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   Brain.hpp                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: issa <issa@student.42.fr>                  +#+  +:+       +#+        */
+/*   By: iabiesat <iabiesat@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/08/26 07:43:03 by issa              #+#    #+#             */
-/*   Updated: 2026/08/30 23:43:07 by issa             ###   ########.fr       */
+/*   Updated: 2026/12/17 19:46:35 by iabiesat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 #define BRAIN_HPP
 
 #include <iostream>
-#include "string"
+#include <string>
 
 class Brain
 {
@@ -24,6 +24,8 @@ public:
 	Brain();
 	Brain(const Brain &obj);
 	Brain &operator=(const Brain &obj);
+	void setIdea(int idx, std::string idea);
+	std::string getIdea(int idx) const;
 	~Brain();
 };
 

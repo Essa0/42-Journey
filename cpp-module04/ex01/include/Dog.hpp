@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   Dog.hpp                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: issa <issa@student.42.fr>                  +#+  +:+       +#+        */
+/*   By: iabiesat <iabiesat@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/08/23 23:50:48 by issa              #+#    #+#             */
-/*   Updated: 2026/12/17 18:13:25 by issa             ###   ########.fr       */
+/*   Updated: 2026/12/17 20:53:07 by iabiesat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,6 +26,8 @@ public:
 	Dog &operator=(const Dog &obj);
 	void makeSound() const;
 	const std::string &getType() const;
+	void setIdea(int idx, std::string idea);
+	std::string getIdea(int idx) const;
 	~Dog();
 };
 
