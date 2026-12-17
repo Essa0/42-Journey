@@ -6,7 +6,7 @@
 /*   By: issa <issa@student.42.fr>                  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/08/23 23:49:06 by issa              #+#    #+#             */
-/*   Updated: 2026/08/25 22:13:32 by issa             ###   ########.fr       */
+/*   Updated: 2026/12/17 18:11:26 by issa             ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,7 +24,7 @@ public:
 	Cat(const Cat &obj);
 	Cat &operator=(const Cat &obj);
 	void makeSound() const;
-	std::string getType() const;
+	const std::string &getType() const;
 	~Cat();
 };
 

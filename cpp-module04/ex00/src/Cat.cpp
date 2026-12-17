@@ -6,7 +6,7 @@
 /*   By: issa <issa@student.42.fr>                  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/08/25 21:53:36 by issa              #+#    #+#             */
-/*   Updated: 2026/08/30 06:57:52 by issa             ###   ########.fr       */
+/*   Updated: 2026/12/17 18:12:29 by issa             ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -40,7 +40,7 @@ Cat::~Cat()
 	std::cout << "Cat Destructor Called" << std::endl;
 }
 
-std::string Cat::getType() const
+const std::string &Cat::getType() const
 {
 	return type;
 }

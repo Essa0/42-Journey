@@ -6,7 +6,7 @@
 /*   By: issa <issa@student.42.fr>                  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/08/23 23:47:18 by issa              #+#    #+#             */
-/*   Updated: 2026/09/02 21:01:04 by issa             ###   ########.fr       */
+/*   Updated: 2026/12/17 18:13:01 by issa             ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,7 +27,7 @@ public:
 	Animal(const Animal &obj);
 	Animal &operator=(const Animal &obj);
 	virtual void makeSound() const;
-	std::string getType() const;
+	const std::string &getType() const;
 
 	virtual ~Animal();
 };

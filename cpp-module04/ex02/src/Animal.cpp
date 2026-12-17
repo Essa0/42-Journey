@@ -6,7 +6,7 @@
 /*   By: issa <issa@student.42.fr>                  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/08/25 21:53:39 by issa              #+#    #+#             */
-/*   Updated: 2026/09/02 21:13:27 by issa             ###   ########.fr       */
+/*   Updated: 2026/12/17 18:15:04 by issa             ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,7 +30,7 @@ Animal &Animal::operator=(const Animal &obj)
 	return *this;
 }
 
-std::string Animal::getType() const
+const std::string &Animal::getType() const
 {
 	return this->type;
 }

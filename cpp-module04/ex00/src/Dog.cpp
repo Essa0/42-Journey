@@ -6,7 +6,7 @@
 /*   By: issa <issa@student.42.fr>                  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/08/25 21:53:34 by issa              #+#    #+#             */
-/*   Updated: 2026/08/30 06:59:27 by issa             ###   ########.fr       */
+/*   Updated: 2026/12/17 18:12:41 by issa             ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -35,7 +35,7 @@ void Dog::makeSound() const
 	std::cout << "Dog Sound" << std::endl;
 }
 
-std::string Dog::getType() const
+const std::string &Dog::getType() const
 {
 	return type;
 }

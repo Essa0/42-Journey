@@ -6,7 +6,7 @@
 /*   By: issa <issa@student.42.fr>                  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/08/23 23:50:48 by issa              #+#    #+#             */
-/*   Updated: 2026/09/01 00:23:11 by issa             ###   ########.fr       */
+/*   Updated: 2026/12/17 18:13:56 by issa             ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,7 +25,7 @@ public:
 	Dog(const Dog &obj);
 	Dog &operator=(const Dog &obj);
 	void makeSound() const;
-	std::string getType() const;
+	const std::string &getType() const;
 	~Dog();
 };
 

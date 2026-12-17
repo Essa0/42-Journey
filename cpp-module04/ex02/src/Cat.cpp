@@ -6,7 +6,7 @@
 /*   By: issa <issa@student.42.fr>                  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/08/25 21:53:36 by issa              #+#    #+#             */
-/*   Updated: 2026/09/02 21:01:18 by issa             ###   ########.fr       */
+/*   Updated: 2026/12/17 18:14:45 by issa             ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -39,7 +39,7 @@ void Cat::makeSound() const
 	std::cout << "Cat Sound >_<" << std::endl;
 }
 
-std::string Cat::getType() const
+const std::string &Cat::getType() const
 {
 	return this->type;
 }
